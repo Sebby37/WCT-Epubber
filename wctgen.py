@@ -31,6 +31,7 @@ CATEGORIES = {
     "arc-7": 13,
     "arc-8": 17,
     "arc-9": 19,
+    "arc-10": 24,
     "edited-machine-translation": 16,
     "low-quality-translation": 12,
     "other": 6,
